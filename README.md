@@ -223,6 +223,7 @@ Through this project, I gained practical experience in:
 
 ## 👨‍💻 Developer
 **Mohd Hasan**
+
 Java Backend Developer | Spring Boot | Microservices | MySQL | MongoDB | Apache Kafka
 
 GitHub: https://github.com/HasanN-tech/Banking-Project-Notification-MicroService
