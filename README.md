@@ -1,7 +1,7 @@
 # Banking-Project-Notification-MicroService
 
 ## 📌 Project Overview
-Notification Microservice is an important component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture.
+Notification Microservice is an important component of an **Enterprise Banking Management Platform** developed using Spring Boot and Microservices Architecture. 
 It is responsible for handling customer notifications related to banking activities such as account creation, money deposits, withdrawals, fund transfers, loan approvals, loan rejections, and transaction updates.
 The service uses Apache Kafka for asynchronous event-driven communication, allowing other microservices to publish business events without directly depending on the Notification Service.
 It follows a layered architecture with Spring Boot, Spring Data JPA, database integration, Kafka consumers, RESTful APIs, DTOs, and centralized exception handling.
